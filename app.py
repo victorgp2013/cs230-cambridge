@@ -1,15 +1,19 @@
+#[DEPLOY] IDENTIFY & EXPLAIN
+# Link: https://cs230-cambridge-bgskhncraq347ok7pmbjgg.streamlit.app/
+# [CSVs and the app.py were added to a GitHub repository, requirements.txt folder lists streamlit, pandas and pydeck for Streamlit cloud to install.
+# the saved favorites part does not persist on Streamlit cloud because the system resets when the app restarts, unlike running the code locally]    
+
 # Run with: streamlit run app.py
 """
 Victor Gouveia Peres - Section 2
 Dataset: Airbnb Camb Listings & Reviews
-App URL: TODO - paste the Streamlit Community Cloud link here after deploying
-
+App URL: https://cs230-cambridge-bgskhncraq347ok7pmbjgg.streamlit.app/
 A price-conscious guest who wants an entire home in Cambridge for a
 2-night stay uses this app to find listings under a price, compare
 median prices by neighbourhood, and see how reviews for a
 neighbourhood have changed over time.
 
-LLM used: Muse (01), as a coding partner. I reviewed, tested, and
+LLM used: Muse, as a coding partner. I reviewed, tested, and
 changed the code it suggested.
 """
 
