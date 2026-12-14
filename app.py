@@ -1,7 +1,8 @@
 #[DEPLOY] IDENTIFY & EXPLAIN
 # Link: https://cs230-cambridge-bgskhncraq347ok7pmbjgg.streamlit.app/
-# [CSVs and the app.py were added to a GitHub repository, requirements.txt folder lists streamlit, pandas and pydeck for Streamlit cloud to install.
-# the saved favorites part does not persist on Streamlit cloud because the system resets when the app restarts, unlike running the code locally]    
+# CSVs and the app.py were added to a GitHub repository, code finds them with APP_FOLDER, requirements.txt file lists streamlit, 
+# pandas and pydeck for Streamlit cloud to install.
+# The saved favorites part does not persist on Streamlit cloud because the system resets when the app restarts, unlike running the code locally    
 
 # Run with: streamlit run app.py
 """
